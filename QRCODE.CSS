@@ -1,0 +1,100 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+/*I decided not to change the root font-size of the html to 62.5% cos i kinda like calculating and using rem based on the root 16px*/
+
+body{
+    background-color: hsl(212, 45%, 89%);
+    max-width: 1440px;
+    height: 960px;
+    margin: 0 auto;
+    margin-top:1.875rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+img{
+    /* here i intentionally made the width of the image to be 90% and not 100% so i can have margin at the left and right and center it perfectly*/
+    height: 18.75rem;
+    width: 90%;
+    display: block;
+    margin: 0 auto;
+    border-style: none;
+    border-radius: 10px;
+}
+
+.qr-container{
+   background-color: hsl(0, 0%, 100%);
+    width: 22rem ;
+    height:34rem;
+    border-style: none;
+    border-radius: 20px;
+    padding-top: 30px;    
+    padding-bottom: 60px; 
+}
+
+h3{
+    margin-top: 40px;
+    margin-bottom: 40px;
+    font-size: 1.5rem;
+    width: 90%;
+    margin-left: 30px;
+    font-weight: 700 ;
+    color: hsl(218, 44%, 22%);
+    text-align: center;
+    justify-content: center;
+    font-family: "Outfit" , sans-serif;
+
+}
+
+p{
+    text-align: center;
+    font-size: 1rem;
+    width: 15.625rem;
+    color:  hsl(216, 15%, 48%);
+    margin: 0 auto;
+    font-weight: 400;
+    font-family: "Outfit" , sans-serif;
+
+}
+
+@media (max-width:376px){
+    .qr-container{
+   background-color: hsl(0, 0%, 100%);
+    width: 16rem ;
+    height:26rem;
+    border-style: none;
+    border-radius: 20px;
+    padding-top: 20px;    
+    padding-bottom: 12px; 
+
+}
+
+img{
+    height: 15rem;
+    width: 90%;
+    display: block;
+    margin: 0 auto;
+    border-style: none;
+    border-radius: 10px;
+
+}
+
+h3{
+    font-size: 1.03rem;
+    width: 280px;
+    font-weight: 700 ;
+    margin: 30px auto;
+}
+p{
+    font-size: 0.84rem;
+    width: 13.9rem;
+    
+
+}
+}
+
